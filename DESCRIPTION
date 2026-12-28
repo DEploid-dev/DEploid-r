@@ -26,6 +26,7 @@ Description: Traditional phasing programs are limited to diploid organisms.
 URL: https://github.com/DEploid-dev/DEploid-r
 BugReports: https://github.com/DEploid-dev/DEploid-r/issues
 License: GPL (>= 3)
+SystemRequirements: zlib
 Depends:
     R (>= 3.1.0),
     DEploid.utils (>= 0.0.1)
